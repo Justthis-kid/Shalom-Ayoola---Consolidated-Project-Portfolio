@@ -1,10 +1,6 @@
-# 🚀 Software Engineering & Project Portfolio
+#Shalom Ayoola's Project Portfolio
 
-Welcome to my central project index! This repository serves as a consolidated directory of my software development work, spanning web applications, automation tools, data science, and algorithmic problem-solving. 
-
-*(Note: For college admissions officers and recruiters—each project below links directly to its dedicated source code repository and, where available, a live interactive demo.)*
-
----
+This repository is meant to act as a directory for my all of my software and web dev projects.
 
 ## 🌟 Featured Projects
 
