@@ -1,14 +1,24 @@
 #Shalom Ayoola's Project Portfolio
 
-This repository is meant to act as a directory for my all of my software and web dev projects.
+This repository is meant to act as a directory for all of my software and web development projects.
 
-## 🌟 Featured Projects
+---
 
-| Project Name | Description | Tech Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **[Project Alpha]** | A web app that helps students track study habits and visualize productivity trends. | React, Node.js, PostgreSQL | [Source Code](#) • [Live Demo](#) |
-| **[Project Beta]** | An automated Python script that scrapes and summarizes local transit delays in real time. | Python, BeautifulSoup, Twilio API | [Source Code](#) |
-| **[Project Gamma]** | A browser-based physics simulator built to demonstrate projectile motion and collision. | JavaScript, HTML5 Canvas | [Source Code](#) • [Live Demo](#) |
+## Passion Projects
+
+| Project Name | Description |Status| Tech Stack | Links |
+| :--- | :--- | :--- | :--- | :--- |
+| **[F²ORGE]** |A unit-safe engineering programming language with reusable equations, calculators, solvers, and graphs| Active | Python, JavaScript, CSS, HTML5, EQ | [Source Code](#) • [Live Demo](#) |
+
+---
+
+## Main Projects
+
+| Project Name | Description |Status| Tech Stack | Links |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Glider Flight Simulator]** | A web and offline app for flying custom glider models | Completed | Python, JavaScript, CSS, HTML5 | [Source Code](#) • [Live Demo](#) |
+| **[Global Grand Real Time Strategy Game 0.9.1. beta]** | An offline GRTS game inspire by HOI4 and Civ | Active | JavaScript, CSS, HTML5 | [Source Code](#) |
+| **[Earthquake Monitor]** | A web app to track and map seismic activity. | JavaScript, HTML5 Canvas | [Source Code](#) • [Live Demo](#) |
 
 ---
 
