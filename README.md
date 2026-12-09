@@ -18,40 +18,34 @@ This repository is meant to act as a directory for all of my software and web de
 | :--- | :--- | :--- | :--- | :--- |
 | **[Glider Flight Simulator]** | A web and offline app for flying custom glider models | Completed | Python, JavaScript, CSS, HTML5 | [Source Code](#) • [Live Demo](#) |
 | **[Global Grand Real Time Strategy Game 0.9.1. beta]** | An offline GRTS game inspire by HOI4 and Civ | Active | JavaScript, CSS, HTML5 | [Source Code](#) |
-| **[Earthquake Monitor]** | A web app to track and map seismic activity. | JavaScript, HTML5 Canvas | [Source Code](#) • [Live Demo](#) |
+| **[Earthquake Monitor]** | A web app to track and map seismic activity. | Sidelined | JavaScript, HTML5 Canvas | [Source Code](#) • [Live Demo](#) |
 
 ---
 
 ## 📂 Complete Project Directory
 
 ### 🌐 Web & Mobile Development
-* **[Project Name](#)** – Brief one-sentence summary of what the app does and who it helps. *(Tech: HTML, CSS, JavaScript)*
-* **[Project Name](#)** – Brief one-sentence summary of the problem it solves. *(Tech: Next.js, Tailwind CSS, Firebase)*
+* **[Project Name](#)** – Brief one-sentence summary of what the app does and who it helps.
+* **Tradits** – A website I was contacted to develop for a start-up.
 
-### 🤖 Data Science, AI & Machine Learning
-* **[Project Name](#)** – Brief one-sentence summary of the dataset analyzed or model trained. *(Tech: Python, Pandas, Scikit-Learn)*
-* **[Project Name](#)** – Brief one-sentence summary of the model's accuracy or findings. *(Tech: PyTorch, OpenCV)*
+### Physics and Math Tools
+* **[F²ORGE](#)** – A simple engineering programming langauge.
 
-### ⚙️ Automation, CLI Tools & Scripts
-* **[Project Name](#)** – Brief one-sentence summary of the workflow automated and time saved. *(Tech: Python, Bash)*
-* **[Project Name](#)** – Brief one-sentence summary of the utility tool. *(Tech: C++, Linux)*
+### Automation tools
+* **[Personal Newsletter)(#)** – Summarize and track google classroom announcements and assignments.
 
-### 🎮 Games & Simulations
-* **[Project Name](#)** – Brief one-sentence summary of gameplay mechanics or simulation goals. *(Tech: C#, Unity)*
-
+### Games & Simulations
+* **[Glider Flight Simulator](#)** – Simulate glider physics.
+* **[Global Strategy RTS v0.9.1 beta](#)** – Grand Real Time Strategy Game.
 ---
 
 ## 🛠️ Technical Skills & Tools
 
-* **Languages:** Python, JavaScript (ES6+), Java, C++, HTML/CSS, SQL
-* **Frameworks & Libraries:** React, Node.js, Express, Flask, Pandas, NumPy
-* **Developer Tools:** Git, GitHub Actions, Docker, VS Code, Linux/Bash
+* **Languages:** Python, JavaScript, HTML/CSS, TypeScript
+* **Frameworks & Libraries:** React, Node.js, NumPy
+* **Developer Tools:** Copilot, Git, GitHub Actions, VS Code, Linux/Bash,
 
 ---
 
-## 📫 Contact & Links
-
-* **GitHub Profile:** [https://github.com](https://github.com)
+## Links
 * **Personal Website / Live Portfolio:** [yourwebsite.com](#)
-* **LinkedIn:** [https://linkedin.com](#)
-* **Email:** your.email@example.com
